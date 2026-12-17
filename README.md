@@ -28,3 +28,7 @@ Review quoted: Marwa Almazrouei, 6 months ago. English original, quoted as writt
 ## Build
 
 Static HTML, one stylesheet, no JavaScript. Design system from Hady Ashraf's dental template; the CSS bundle is the same one the other previews use, with this clinic's palette.
+
+## Location source
+
+Place URL and coordinates recorded from the clinic's own Google place URL, read 17 December 2026. Use these, not a text query, if a map embed is ever added back.
